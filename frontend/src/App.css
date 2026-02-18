@@ -1,0 +1,230 @@
+/* ===== GLOBAL ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6fb;
+  color: black;
+}
+
+/* ===== CENTER WRAPPER (AUTH) ===== */
+.page-center {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+}
+
+/* ===== AUTH ===== */
+.auth-container {
+  width: 360px;
+  padding: 30px;
+  background: #6a1b9a;
+  border-radius: 14px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.auth-container h2 {
+  color: white;
+  margin-bottom: 25px;
+}
+
+/* ===== INPUTS ===== */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* ===== BUTTON ===== */
+button {
+  padding: 12px;
+  background: #4a148c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #38006b;
+}
+
+/* ===== DASHBOARD HOME ===== */
+.dashboard {
+  text-align: center;
+}
+
+.dashboard-boxes {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.dashboard-box {
+  width: 240px;
+  height: 140px;
+  background: #6a1b9a;
+  color: white;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* =================================================
+   FULL PAGE DASHBOARD (VIEW / MARK ATTENDANCE)
+================================================= */
+
+.dashboard-page {
+  min-height: 100vh;
+  width: 100vw;               /* 🔥 FULL PAGE */
+  padding: 30px;
+}
+
+.dashboard-content {
+  width: 100%;                /* 🔥 NO WIDTH LIMIT */
+}
+
+/* ===== HEADER ===== */
+.attendance-header {
+  background: #6a1b9a;
+  color: white;
+  padding: 20px 30px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.attendance-header h2 {
+  margin: 0;
+  font-size: 26px;
+}
+
+/* ===== HEADER ACTIONS ===== */
+.attendance-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.attendance-actions input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.attendance-actions button {
+  background: black;
+  padding: 10px 18px;
+  border-radius: 6px;
+}
+
+/* ===== CARD ===== */
+.attendance-table-container {
+  background: white;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 14px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+th {
+  background: #ede7f6;
+}
+
+tr:hover {
+  background: #f9f5ff;
+}
+/* ===== NAVBAR ===== */
+.navbar {
+  width: 100%;
+  height: 60px;
+  background: #6a1b9a;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+}
+
+.navbar-title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.navbar-links button {
+  background: transparent;
+  border: none;
+  color: white;
+  margin-left: 20px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.navbar-links button:hover {
+  text-decoration: underline;
+}
+/* ===== APP SHELL (POST LOGIN) ===== */
+.app-shell {
+  min-height: 100vh;
+  width: 100%;
+  background: #f4f6fb;
+}
+/* ===== MARK ATTENDANCE CHOICE BOXES ===== */
+
+.mark-choice-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 60px;
+}
+
+.mark-choice-box {
+  width: 260px;
+  height: 140px;
+  background: #6a1b9a;
+  color: white;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.mark-choice-box:hover {
+  background: #4a148c;
+  transform: translateY(-5px);
+}
+.navbar-links button.active {
+  border-bottom: 3px solid white;
+  font-weight: bold;
+}
